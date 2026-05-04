@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 453.76899999999995 201.8" width="453.76899999999995" height="201.8" style="--bg:#FFFFFF;--fg:#27272A;background:var(--bg)">
+<style>
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="ROOT" data-to="N001" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="204.65449999999996,76.9 204.65449999999996,94.9 76.1655,94.9 76.1655,112.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ROOT" data-to="N002" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="204.65449999999996,76.9 204.65449999999996,94.9 204.65449999999996,94.9 204.65449999999996,112.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ROOT" data-to="N003" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="204.65449999999996,76.9 204.65449999999996,94.9 355.3734999999999,94.9 355.3734999999999,112.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="ROOT" data-label="logo/" data-shape="rectangle">
+  <rect x="169.22999999999996" y="40" width="70.84899999999999" height="36.900000000000006" rx="0" ry="0" fill="#172554" stroke="#38bdf8" stroke-width="2px" />
+  <text x="204.65449999999996" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="#ffffff" dy="4.55">logo/</text>
+</g>
+<g class="node" data-id="N001" data-label=".mcp/" data-shape="rectangle">
+  <rect x="40" y="112.9" width="72.33099999999999" height="36.900000000000006" rx="0" ry="0" fill="#e0f2fe" stroke="#0284c7" stroke-width="0.75" />
+  <text x="76.1655" y="131.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a" dy="4.55">.mcp/</text>
+</g>
+<g class="node" data-id="N002" data-label="mbra-logo.jpeg" data-shape="rectangle">
+  <rect x="140.33099999999996" y="112.9" width="128.647" height="36.900000000000006" rx="0" ry="0" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.75" />
+  <text x="204.65449999999996" y="131.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a" dy="4.55">mbra-logo.jpeg</text>
+</g>
+<g class="node" data-id="N003" data-label="README.md" data-shape="rectangle">
+  <rect x="296.97799999999995" y="112.9" width="116.79099999999998" height="36.900000000000006" rx="0" ry="0" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.75" />
+  <text x="355.3734999999999" y="131.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a" dy="4.55">README.md</text>
+</g>
+</svg>
