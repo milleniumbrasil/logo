@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "diagram:mcp": "vaults-diagram-mcp",
+    "diagram:render": "vaults-mermaid-render"
+  },
+  "dependencies": {
+    "vaults-diagram-tools": "0.1.3"
+  }
+}
